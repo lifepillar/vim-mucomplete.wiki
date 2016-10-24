@@ -3,7 +3,9 @@
 If you use Vim 8 or Vim 7 with support for packages (echo `has('packages')` prints `1`), I strongly recommend that you install µcomplete as a package. Just clone this repo inside `pack/*/start`, e.g.,
 
 ```
-git clone https://github.com/lifepillar/vim-mucomplete.git $HOME/.vim/pack/bundle/start/mucomplete
+mkdir -p ~/.vim/pack/bundle/start
+cd ~/.vim/pack/bundle/start && \
+git clone https://github.com/lifepillar/vim-mucomplete.git
 ```
 
 Otherwise, use your preferred installation method. A few options are listed below.
