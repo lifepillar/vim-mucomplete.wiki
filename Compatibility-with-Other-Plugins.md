@@ -1,4 +1,6 @@
-## clang_complete
+Plugins that are known to work with µcomplete:
+
+[x] clang_complete
 
 Works out of the box (but don't forget to set `g:clang_library_path`!).
 
