@@ -1,12 +1,3 @@
-## Plugins that are known to work with µcomplete:
-
-- clang_complete
-- jedi-vim
-- SQL (Vim)
-- UltiSnips
-
-Probably most others :)
-
 ## Plugins with some compatibility issues
 
 
