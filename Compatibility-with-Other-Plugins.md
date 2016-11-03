@@ -18,6 +18,8 @@ There are two workarounds if you still want to use UltiSnips with PHP:
 2. Disable automatic completion (and do not trigger completion during
    snippet expansion).
 
+See also https://github.com/lifepillar/vim-mucomplete/issues/11.
+
 ### vim-peekabo
 
 To make it live peacefully with µcomplete, set:
