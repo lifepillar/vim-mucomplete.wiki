@@ -2,7 +2,10 @@
 
 - clang_complete
 - jedi-vim
+- SQL (Vim)
 - UltiSnips
+
+Probably most others :)
 
 ## Plugins with some compatibility issues
 
