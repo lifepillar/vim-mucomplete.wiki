@@ -12,7 +12,7 @@ when
 3. you try to move between the different parts of a snippet while
    expanding a snippet (and you discover that you can't).
 
-There are two workarounds:
+There are two workarounds if you still want to use UltiSnips with PHP:
 
 1. Remove `'omni'` from PHP's completion chain;
 2. Disable automatic completion (and do not trigger completion during
