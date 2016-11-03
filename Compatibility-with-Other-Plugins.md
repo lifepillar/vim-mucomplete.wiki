@@ -1,4 +1,4 @@
-Plugins that are known to work with µcomplete:
+## Plugins that are known to work with µcomplete:
 
 - clang_complete
 - jedi-vim
