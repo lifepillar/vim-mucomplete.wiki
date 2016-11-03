@@ -10,7 +10,7 @@ when
 1. automatic completion is on;
 2. the `'omni'` method is in your completion chain;
 3. you try to move between the different parts of a snippet while
-   expanding a snippet.
+   expanding a snippet (and you discover that you can't).
 
 There are two workarounds:
 
