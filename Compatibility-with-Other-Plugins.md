@@ -1,7 +1,7 @@
 ## Plugins with some compatibility issues
 
 
-### PHP (Vim plugin)
+### PHP (Vim plugin) + UltiSnips
 
 In some versions of Vim, there is a known compatibility issue between
 PHP's `omnifunc` function and UltiSnips. The bug is hit by µcomplete
