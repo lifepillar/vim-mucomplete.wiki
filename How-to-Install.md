@@ -5,7 +5,7 @@ If you use Vim 8 or Vim 7 with support for packages (echo `has('packages')` prin
 ```
 mkdir -p ~/.vim/pack/bundle/start
 cd ~/.vim/pack/bundle/start && \
-git clone https://github.com/lifepillar/vim-mucomplete.git
+git clone --depth 1 https://github.com/lifepillar/vim-mucomplete.git
 ```
 
 Otherwise, use your preferred installation method. A few options are listed below.
