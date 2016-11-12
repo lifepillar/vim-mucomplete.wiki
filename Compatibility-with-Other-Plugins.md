@@ -20,6 +20,30 @@ There are two workarounds if you still want to use UltiSnips with PHP:
 
 See also [this discussion](https://github.com/lifepillar/vim-mucomplete/issues/11).
 
+### SnipMate
+
+Use the following settings:
+
+```vim
+let g:snipMate['no_match_completion_feedkeys_chars'] = ''
+let g:mucomplete#user_mappings = { 'snip' : "\<plug>snipMateShow" }
+let g:mucomplete#chains = { 'default': ['snip', 'keyn'] } " For instance
+" Define SnipMate's trigger as follows:
+imap <expr> <c-j> (pumvisible() ? "\<c-y>" : "") . "\<plug>snipMateNextOrTrigger"
+```
+
+If you want to use `<tab>` to expand snippets, you have to either disable µcomplete's mappings:
+
+```vim
+let g:mucomplete#no_mappings = 1
+```
+
+or map the manual completion trigger to something else, e.g.,
+
+```vim
+imap <c-j> <plug>(MUcompleteFwd)
+```
+
 ### vim-peekabo
 
 To make it live peacefully with µcomplete, set:
