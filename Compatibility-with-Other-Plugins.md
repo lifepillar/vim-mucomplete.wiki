@@ -1,7 +1,9 @@
-## Plugins with some compatibility issues
 
+- [PHP (Vim plugin) + UltiSnips](#php-ultisnips)
+- [SnipMate](#snipmate)
+- [vim-peekabo](#peekabo)
 
-### PHP (Vim plugin) + UltiSnips
+### <a name="php-ultisnips"></a>PHP (Vim plugin) + UltiSnips
 
 In some versions of Vim, there is a known compatibility issue between
 PHP's `omnifunc` function and UltiSnips. The bug is hit by µcomplete
@@ -20,7 +22,7 @@ There are two workarounds if you still want to use UltiSnips with PHP:
 
 See also [this discussion](https://github.com/lifepillar/vim-mucomplete/issues/11).
 
-### SnipMate
+### <a name="snipmate"></a>SnipMate
 
 Use the following settings:
 
@@ -44,7 +46,7 @@ or map the manual completion trigger to something else, e.g.,
 imap <c-j> <plug>(MUcompleteFwd)
 ```
 
-### vim-peekabo
+### <a name="peekabo"></a>vim-peekabo
 
 To make it live peacefully with µcomplete, set:
 
