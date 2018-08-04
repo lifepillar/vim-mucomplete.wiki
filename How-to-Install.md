@@ -1,6 +1,6 @@
 ## Installation
 
-If you use Vim 8 or Vim 7 with support for packages (echo `has('packages')` prints `1`), I strongly recommend that you install µcomplete as a package. Just clone this repo inside `pack/*/start`, e.g.,
+If you use Vim 8 or Vim 7 with support for packages (echo `has('packages')` prints `1`), I strongly recommend that you install MUcomplete as a package. Just clone this repo inside `pack/*/start`, e.g.,
 
 ```
 mkdir -p ~/.vim/pack/bundle/start
