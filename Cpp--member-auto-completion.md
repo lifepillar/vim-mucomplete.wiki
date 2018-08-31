@@ -1,3 +1,5 @@
+## Vim-mucomplete Configuration
+
 The below configuration suppresses the auto completion popup for all cases except after a '.', '->' or '::' while editing C++ type files. The 'omni' completion type is attempted first, as it is considered the most useful when writing C++ code.
 
 This config attempts to give auto completion only when needed to avoid excessive popups when writing C++ code.
@@ -24,23 +26,38 @@ let g:mucomplete#chains = {}
 let g:mucomplete#chains.default = ['omni', 'c-n', 'path', 'tags']
 ```
 
-A plugin providing omni completion is also required. An example using clangd and LanguageClient-neovim is provided below:
+## Omni completion
+
+A plugin providing omni completion is also required. This can be provided by a number of different plugins:
+
+### LanguageClient-neovim
+
+An example using clangd and [LanguageClient-neovim](https://github.com/autozimu/LanguageClient-neovim) is provided below:
 
 ```vim
 let g:LanguageClient_serverCommands = {
     \ 'cpp': ['/usr/local/bin/clangd']
     \ }
-```
 
-
-Finally, the plugins need to be added to vim. An example using vim-plug is provided below:
-
-```vim
 call plug#begin('~/.vim/plugged')
   Plug 'lifepillar/vim-mucomplete'
   Plug 'autozimu/LanguageClient-neovim', {
     \ 'branch': 'next',
     \ 'do': 'bash install.sh',
     \ }
+call plug#end()
+
+```
+
+### OmniCppComplete
+
+An alternative config using a tags file and '[OmniCppComplete](https://github.com/vim-scripts/OmniCppComplete)'. This is less accurate, but easier to install:
+
+```vim
+set tags=./tags
+
+call plug#begin('~/.vim/plugged')
+  Plug 'lifepillar/vim-mucomplete'
+  Plug 'vim-scripts/OmniCppComplete'
 call plug#end()
 ```
