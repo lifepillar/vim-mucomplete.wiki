@@ -20,7 +20,7 @@ let g:mucomplete#enable_auto_at_startup = 1
 
 
 " Allow auto popup without tab key for member completion in cpp, also if manually invoked via tab key:
-let s:cpp_cond = { t -> (t =~# '\m\k\%(->\|::\|\.\)$') || (g:mucomplete_with_key && t =~# '\m\k\k$') }
+let s:cpp_cond = { t -> (t =~# '\m\(\k\|)\)\%\(->\|::\|\.\)$') || (g:mucomplete_with_key && t =~# '\m\k\k$') }
 let g:mucomplete#can_complete.cpp = { 'omni': s:cpp_cond }
 let g:mucomplete#chains = {}
 let g:mucomplete#chains.default = ['omni', 'c-n', 'path', 'tags']
