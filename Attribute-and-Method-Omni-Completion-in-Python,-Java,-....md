@@ -1,10 +1,10 @@
-The following setup makes `<tab>/<plug>(MUcompleteFwd)` use omni completion after `.` preceded by an object outside of comments and strings in java, vim, ... 
+The following setup makes `<tab>/<plug>(MUcompleteFwd)` use omni completion after `.` preceded by an object outside of comments and strings in python, java, ... 
 Analogously for all other languages that use `.` to refer to a method or attribute in an object.
 
 ```vim
 let g:mucomplete#can_complete = {
-        \ 'python': {'omni': { t -> t =~# '\k\+[.]\k*' . '$' && !IsLiteral() }, },
-        \ 'java': {'omni': { t -> t =~# '\k\+[.]\k*' . '$' && !IsLiteral() }, },
+        \ 'python': {'omni': { t -> t =~# '\m\%(\k\|)\|]\)\%[.]\k*' . '$' && !IsLiteral() }, },
+        \ 'java': {'omni': { t -> t =~# '\m\%(\k\|)\|]\)\%[.]\k*' . '$' && !IsLiteral() }, },
 \ }
 
 " similar to definition of b:match_skip in $VIMRUNTIME/ftplugin/vim.vim
