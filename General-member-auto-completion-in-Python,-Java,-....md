@@ -3,8 +3,8 @@ Analogously for all other languages that use `.` to refer to a method or attribu
 
 ```vim
 let g:mucomplete#can_complete = {
-        \ 'python': {'omni': { t -> t =~# '\m\%(\k\|)\|]\)\%[.]\k*' . '$' && !IsLiteral() }, },
-        \ 'java': {'omni': { t -> t =~# '\m\%(\k\|)\|]\)\%[.]\k*' . '$' && !IsLiteral() }, },
+        \ 'python': {'omni': { t -> t =~# '\m[[:keyword:])\]][.]\k*[.]\k*' . '$' && !IsLiteral() }, },
+        \ 'java': {'omni': { t -> t =~# '\m[[:keyword:])\]][.]\k*[.]\k*' . '$' && !IsLiteral() }, },
 \ }
 
 " similar to definition of b:match_skip in $VIMRUNTIME/ftplugin/vim.vim
